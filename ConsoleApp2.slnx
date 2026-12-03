@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ConsoleApp2/task1.csproj" />
+  <Project Path="task2/task2.csproj" />
+  <Project Path="task3/task3.csproj" />
+  <Project Path="task4/task4.csproj" Id="049a2eb4-b05b-49b2-92e5-07ed03dac2b2" />
+  <Project Path="task5/task5.csproj" Id="1d753b1f-1699-4f5f-9619-1dfe56845e7d" />
+  <Project Path="task6/task6.csproj" Id="7fd0aa67-e61d-41e4-aa05-1bfc12371d46" />
+</Solution>
